@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDNIGHT - Legend of Japan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="Midnight Logo" class="logo-pc">
+            <img src="logo-mobile.png" alt="Midnight Logo" class="logo-mobile">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">ГЛАВНАЯ</a></li>
+                <li><a href="#">ИСТОРИЯ</a></li>
+                <li><a href="#">ЧЛЕНЫ КЛУБА</a></li>
+                <li><a href="#">АВТОМОБИЛИ</a></li>
+                <li><a href="#">НОВОСТИ</a></li>
+                <li><a href="#">ГАЛЕРЕЯ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ДОБРО ПОЖАЛОВАТЬ В ЛЕГЕНДУ.<br>МИДНАЙТ КЛАБ В ЯПОНИИ.</h1>
+            <p class="subtitle">СКОРОСТЬ - ОДЕРЖИМОСТЬ - ВЛИЯНИЕ</p>
+        </div>
+    </section>
+
+    <section class="legacy">
+        <div class="section-divider"></div>
+        <div class="legacy-container">
+            <div class="legacy-text legacy-trigger">
+                <h2>НАСЛЕДИЕ</h2>
+                <span class="japanese">伝説</span>
+                <p>истоки скорости. хроники вангана</p>
+                <div class="legacy-link" onclick="openLegacyModal()">УЗНАТЬ БОЛЬШЕ</div>
+            </div>
+            <div class="legacy-image-container fade-edges">
+                <img src="car-side-view.jpeg" alt="Legacy Car">
+            </div>
+        </div>
+        <div class="section-divider"></div>
+    </section>
+
+    <section class="elite">
+        <h3>ЭЛИТА КЛУБА</h3>
+        <div class="card-grid">
+            <div class="card" onclick="openModal('ryuji')">
+                <div class="card-inner">
+                    <img src="ryuji-photo.png" alt="Рюдзи Ёсида">
+                    <div class="card-info">
+                        <h4>РЮДЗИ ЁСИДА</h4>
+                        <span class="jp-small">伝説</span>
+                        <p>The Midnight Porsche</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-image-box"><img id="modalImg" src=""></div>
+                <div class="modal-text-box">
+                    <h2 id="modalTitle"></h2>
+                    <span class="jp-large">伝説</span>
+                    <p id="modalDesc"></p>
+                    <div class="modal-footer">
+                        <p><strong>Автомобиль:</strong> <span id="modalCar"></span></p>
+                        <p><strong>Клуб:</strong> Mid Night Club</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="legacyModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeLegacyModal()">&times;</span>
+            <div class="modal-text-box">
+                <h2 style="color: #802020;">ФИЛОСОФИЯ НАСЛЕДИЯ</h2>
+                <span class="jp-large">伝説</span>
+                <div class="modal-scroll-area">
+                    <p>В японской культуре наследие — это живая передача мастерства и чести. Для Mid Night Club это означало строжайший кодекс: ты не мог стать частью легенды, если твои навыки ставили под угрозу других.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
